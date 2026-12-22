@@ -1,0 +1,229 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    direction: rtl;
+}
+
+.bg-primary {
+    direction: rtl;
+    background-color: #054eb0;
+}
+
+.p-2 {
+    padding: 2rem 2rem;
+}
+
+
+
+h2 {
+    text-align: center;
+    margin-top: 2rem;
+    margin-bottom: 1rem;
+}
+
+h2:after {
+    display: block;
+    height: 2px;
+    width: 100px;
+    background: #054eb0;
+    content: " ";
+    margin: 1.5rem auto;
+}
+
+.hero {
+    position: relative;
+    color: #fff;
+    height: 90vh;
+    background-image: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url(pic/hero.jpg);
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+    margin-bottom: 2rem;
+}
+
+.hero-text-box {
+    position: absolute;
+    width: 900px;
+    left: 50%;
+    top: 30%;
+    text-align: right;
+    transform: translateX(-50%);
+}
+
+.hero-text-box h1 {
+    color: #fff;
+    font-size: 3.4rem;
+    font-weight: 300;
+    letter-spacing: 1px;
+    word-spacing: 4px;
+    line-height: 3rem;
+    text-transform: uppercase;
+    margin-bottom: 2rem;
+}
+
+.hero-text-box p {
+    font-size: 2rem;
+}
+
+
+
+/* Features*/
+
+
+.features {
+    display: flex;
+    justify-content: space-between;
+    padding: 1rem 0;
+}
+
+.features .item {
+    padding: 1rem;
+    text-align: center;
+}
+
+.features .item h3 {
+    margin-bottom: 1rem;
+    margin-top: 2rem;
+}
+
+.features .item p{
+    font-size: 1.1rem;
+}
+
+.services {
+    background: #f4f4f4;
+    padding-top: 2rem ;
+}
+
+
+/* الخدمات */
+
+
+.service-list {
+    display: flex;
+    
+}
+
+.ser-photo {
+    margin: 0;
+    background: #000;
+    flex: 1;
+    overflow: hidden;
+    position: relative;
+    
+}
+
+.ser-photo img {
+    width: 100%;
+    opacity: 1;
+    transform: scale(1.03);
+    transition: transform .3s, opacity .3s;
+}
+
+.ser-photo img:hover {
+    opacity: 0.7;
+    transform: scale(1.2);
+}
+
+.caption {
+    display: block;
+    z-index: 3;
+    position: absolute;
+    bottom: 0;
+    text-align: center;
+    font-size: .8rem;
+    width: 100%;
+    color: #fff;
+    background: rgba(0,0,0,.7);
+    transition: all .3s;
+}
+
+
+.contact {
+    background-image: linear-gradient(rgba(0,0,0,0.8), rgba(0,0,0,0.8)), url(pic/code.jpg);
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+    height: 80vh;
+    color: #fff;
+}
+
+.contact-form {
+    direction: rtl;
+    position: absolute;
+    right: 2rem;
+}
+
+.separate {
+    display: flex;
+}
+
+.mail-func {
+    flex: 1;
+}
+
+.social {
+    flex: 1;
+}
+
+
+
+
+@media(max-width:500px) {
+    
+    .hero-text-box {
+        width: 400px;
+        margin: 0 auto;
+        text-align: center;
+    }
+    
+    .hero-text-box h1,
+    .hero-text-box p {
+        text-align: center;
+    }
+    
+    .hero-text-box h1 {
+        font-size: 3rem;
+    }
+    
+    .hero-text-box p {
+        font-size: 1.5rem;
+        margin-bottom: 1.5rem;
+    }
+    
+    .features {
+        display: block;
+    }
+    
+    .service-list{
+        display: block;
+    }
+    .ser-photo {
+        display: block;
+        width: 100%;
+        position: relative;
+    }
+    
+    .caption {
+        display: block;
+        z-index: 3;
+        position: absolute;
+        bottom: 0;
+        text-align: center;
+        color: #fff;
+        background: rgba(0,0,0,.7);
+    }
+    
+    .separate {
+        display: block;
+    }
+}
+
+
+
+
+
